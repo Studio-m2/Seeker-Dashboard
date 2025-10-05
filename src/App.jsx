@@ -5,6 +5,7 @@ import Home from "./pages/Home.jsx";
 import Login from "./pages/Login.jsx";
 import Signup from "./pages/Signup.jsx";
 import ProviderDashboard from "./pages/provider/ProviderDashboard.jsx";
+import FinderDashboard from "./pages/finder/FinderDashboard.jsx";
 
 function Navbar() {
   const location = useLocation();
@@ -54,6 +55,7 @@ export default function App() {
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<Signup />} />
         <Route path="/provider-dashboard" element={<ProviderDashboard />} />
+            <Route path="/finder-dashboard" element={<FinderDashboard />} />
         {/* <Route path="/services" element={<Services />} /> */}
       </Routes>
     </Router>

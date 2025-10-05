@@ -10,7 +10,7 @@ const SearchServicePage = () => {
       price: 50,
       rating: 4.5,
       location: "New York",
-      image: "https://via.placeholder.com/100",
+      image: "https://randomuser.me/api/portraits/men/47.jpg",
     },
     {
       id: 2,
@@ -19,7 +19,7 @@ const SearchServicePage = () => {
       price: 70,
       rating: 4.7,
       location: "Los Angeles",
-      image: "https://via.placeholder.com/100",
+      image: "https://randomuser.me/api/portraits/men/48.jpg",
     },
     {
       id: 3,
@@ -28,7 +28,7 @@ const SearchServicePage = () => {
       price: 40,
       rating: 4.2,
       location: "Chicago",
-      image: "https://via.placeholder.com/100",
+      image: "https://randomuser.me/api/portraits/men/49.jpg",
     },
     {
       id: 4,
@@ -37,7 +37,7 @@ const SearchServicePage = () => {
       price: 60,
       rating: 4.6,
       location: "New York",
-      image: "https://via.placeholder.com/100",
+      image: "https://randomuser.me/api/portraits/men/50.jpg",
     },
   ];
 

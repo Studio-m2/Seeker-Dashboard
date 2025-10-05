@@ -16,7 +16,14 @@ export default function Login() {
 
       if (role === "provider") {
         navigate("/provider-dashboard"); // ✅ go to provider dashboard
-      } else {
+      } 
+      
+      else if (role === "finder") {
+        navigate("/finder-dashboard"); // ✅ go to provider dashboard
+      }
+      
+      
+      else {
         navigate("/"); // or customer dashboard later
       }
     } else {

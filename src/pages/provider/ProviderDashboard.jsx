@@ -20,8 +20,7 @@ import Bookings from "./Bookings";
 import Earnings from "./Earnings";
 import Reviews from "./Reviews";
 import Notifications from "./Notifications";
-import ServiceSeekerDashboard from "../finder/SeekerService";
-import SearchServicePage from "../finder/SearchServive";
+
 
 export default function ProviderDashboard() {
   const [activePage, setActivePage] = useState("profile");
@@ -46,11 +45,6 @@ export default function ProviderDashboard() {
         return <Reviews />;
       case "notifications":
         return <Notifications />;
-  case "SeekerService":
-        return <ServiceSeekerDashboard />;
-
-          case "SearchServive":
-        return <SearchServicePage />;
 
       default:
         return <Profile />;
@@ -79,8 +73,7 @@ export default function ProviderDashboard() {
               { id: "reviews", icon: <Star size={18} />, label: "Reviews" },
               { id: "notifications", icon: <Bell size={18} />, label: "Notifications" },
 
-                 { id: "SeekerService", icon: < UserSearch size={18} />, label: "Seeker" },
-              { id: "SearchServive", icon: <Search size={18} />, label: "SearchService" },
+           
             ].map(({ id, icon, label }) => (
               <button
                 key={id}
